@@ -22,6 +22,10 @@
         ['work', "things I've built"],
         ['papers', 'research & publications'],
         ['experience', "where I've been"],
+        ['skills', 'technical and professional skills'],
+        ['teaching', 'teaching and mentoring'],
+        ['education', 'degrees and thesis'],
+        ['languages', 'spoken languages'],
         ['contact', 'say hi'],
         ['theme', 'toggle light / dark'],
         ['clear', 'clear the screen'],
@@ -31,13 +35,16 @@
         me: 'about', whois: 'about', projects: 'work', research: 'papers', publications: 'papers',
         pubs: 'papers', cv: 'experience', resume: 'experience', jobs: 'experience', hire: 'contact',
         email: 'contact', blog: 'news', exit: 'exit', quit: 'exit',
+        stack: 'skills', technologies: 'skills', mentoring: 'teaching', tutor: 'teaching',
+        degrees: 'education', school: 'education', language: 'languages',
     });
-    const SECTIONS = ['about', 'news', 'work', 'papers', 'experience', 'contact'];
+    const SECTIONS = ['about', 'news', 'work', 'papers', 'experience', 'skills', 'teaching', 'education', 'languages', 'contact'];
     const VERBS = ['Distilling', 'Quantizing', 'Predistorting', 'Backpropagating', 'Pruning', 'Compressing',
         'Convolving', 'Fine-tuning', 'Benchmarking', 'Tokenizing', 'Annealing', 'Overfitting'];
     const GLYPHS = ['·', '✢', '✶', '✻', '✽', '✻', '✶', '✢'];
     const LS = [['about.md', 'about'], ['news.log', 'news'], ['projects/', 'work'], ['papers.bib', 'papers'],
-        ['todo.md', 'experience'], ['contact.vcf', 'contact']]
+        ['todo.md', 'experience'], ['skills.json', 'skills'], ['teaching.md', 'teaching'],
+        ['education.md', 'education'], ['languages.json', 'languages'], ['contact.vcf', 'contact']]
         .map(([file, cmd]) => `<a href="#${cmd}" data-run="/${cmd}">${file}</a>`).join('');
 
     // Lift the pre-rendered transcript into command templates.
